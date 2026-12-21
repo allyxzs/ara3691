@@ -1,0 +1,10 @@
+name: ara3691
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Cartography & Map Making Scale & Distance Calculator — converts map measurements for map sheets: real distance and area from the scale you type in (ARA 3691, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3691:
+    main: src/main.cr
