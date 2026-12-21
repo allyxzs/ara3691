@@ -1,0 +1,33 @@
+{
+ "n": 3691,
+ "name": "Cartography & Map Making Scale & Distance Calculator",
+ "function": "converts map measurements for map sheets: real distance and area from the scale you type in",
+ "palette": "#e2e8f0",
+ "layout": "grid",
+ "port": 36910,
+ "defaults": [
+  8.0,
+  25000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  2.0,
+  250.0,
+  2.5,
+  2.5
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 28 L44 16 L76 28 L106 16 V92 L76 104 L44 92 L14 104Z\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M44 16 V92 M76 28 V104\" stroke=\"#e2e8f0\" stroke-width=\"5\" opacity=\".7\"/></svg>"
+}
